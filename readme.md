@@ -2,7 +2,7 @@
 ## it's test git readme
 
 
-* firs par.*
+* firs par.
 
 
 ```bash
